@@ -1,0 +1,12 @@
+{
+  "client_family": "discord-phoenix",
+  "renderer": "gpui",
+  "channel": "alpha",
+  "experiments_flag": true,
+  "plugins": [
+    { "name": "AccountPanelServerProfile", "runtime": "sandbox-ts", "enabled": true },
+    { "name": "AddAttachments", "runtime": "sandbox-ts", "enabled": true },
+    { "name": "AltKrispSwitch", "runtime": "sandbox-ts", "enabled": true },
+    { "name": "AlwaysAnimate", "runtime": "sandbox-ts", "enabled": false }
+  ]
+}
